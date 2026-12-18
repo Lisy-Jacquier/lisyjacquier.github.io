@@ -1,97 +1,124 @@
 <!doctype html>
 <html lang="fr">
     <head>
-        <!-- Required meta tags -->
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Portfolio de Lisy Jacquier - BTS SIO SLAM">
         <meta name="author" content="Lisy Jacquier">
-
-        <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
-
-        <title>Portfolio de Lisy Jacquier (BTS SIO 2027)</title>
+        <title>Portfolio de JACQUIER Lisy (BTS SIO 2027)</title>
         <link rel="icon" href="favicon.ico">
-        <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" 
-              rel="stylesheet">
-        <link href="accueil.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@700&family=Fira+Code:wght@400;700&family=Space+Grotesk:wght@400;700&family=Poppins:wght@400;600&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Inter:wght@400;600&display=swap">
+        <link href="style/css/accueil.css" rel="stylesheet" type="text/css"/>
+
     </head>
     <body>
-        <nav class="navbar navbar-dark bg-dark fixed-top navbar-expand-md">
+        <div id="menu"></div>
+        <header class="accueil">
+            <canvas id="matrix" width="360" height="300" aria-hidden="true" ></canvas>
             <div class="container">
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar" aria-controls="navbar">
-                    <span class="sr-only">Navigation raccourcie</span>☰
-                </button>
-                <a class="navbar-brand" href="#">Mon portfolio</a>
-                <div id="navbar" class="navbar-collapse collapse">
-                    <ul class="nav navbar-nav">
-                        <li class="active nav-item">
-                            <a href="index.html" class="nav-link"><span class="fa fa-home"></span> Accueil</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="pages/cv.html" class="nav-link"><span class="fa fa-id-badge"></span> CV</a>
-                        </li>
-                        <li class="dropdown nav-item">
-                            <a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button">
-                                <span class="fa fa-list-alt"></span> Réalisations <span class="caret"></span>
-                            </a>
-                            <ul class="dropdown-menu" role="menu">
-                                <li role="presentation" class="dropdown-header dropdown-item">En autonomie</li>
-                                <li role="presentation" class="dropdown-item"><a role="menuitem" href="index.html">Mon protfolio</a></li>
-                                <li role="presentation" class="dropdown-item"><a role="menuitem" href="#">Site web</a></li>
-                                <li role="presentation" class="dropdown-item"><a role="menuitem" href="#">Études et analyses</a></li>
-                                <li role="presentation" class="dropdown-divider"></li>
-                                <li role="presentation" class="dropdown-header dropdown-item">En entreprise</li>
-                                <li role="presentation" class="dropdown-item"><a role="menuitem" href="#">Projet de 1ère année</a></li>
-                                <li role="presentation" class="dropdown-item"><a role="menuitem" href="#">Projet de 2ème année</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a href="pages/contact.html" class="nav-link"><span class="fa fa-envelope"></span> Me contacter</a></li>
-                    </ul>
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h1> <i class="fa fa-code"></i> Mon portfolio </h1>
+                        <p>Je m'appelle Lisy, j'ai 20 ans et je suis actuellement étudiante en deuxième année de BTS SIO (Services Informatiques aux Organisations).
+                            Ce portfolio à pour objectif de présenter mon parcours, les compétences que j'ai acquises au cours de ma formation, ainsi que les différents projets sur lesquels j'ai eu l'occasion de travailler.</p>
+                        <a class="btn btn-detail btn-lg" href="pages/cv.html">Voir mon CV</a>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <figure><img id="maPhoto" width="200" height="200" src="style/images/photoPortfolioCV.jpg" alt="Ma photo d'identité"></figure>
+                    </div>
                 </div>
             </div>
-        </nav>
-        <div class="jumbotron"><!-- Emplacement pour le contenu principal de la page -->
-            <div class="container">
-                <h1>Mon portfolio !</h1>
-                <p>
-                    <img id="maPhoto" class="float-left rounded" src="FichiersTP1/images/photocv.jpg"
-                         alt="Ma photo d'identité">Je m'appelle Lisy Jacquier, j'ai 19 ans et ce site a pour
-                    vocation de me présenter en tant que personne, en tant qu'étudiante
-                    et candidate à l'obtention du BTS SIO (Services Informatiques
-                    aux Organisations) et en tant que future professionnelle de l'informatique.
-                </p>
-                <p><a class="btn btn-primary btn-lg" href="pages/cv.html" role="button">En savoir plus »</a></p>
-            </div>
-        </div>
-        <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4">
-                    <h2>Le BTS SIO</h2>
-                    <p>J’ai choisi le BTS SIO pour apprendre concrètement l’informatique et explorer différents métiers du numérique. Cette formation me permet de développer des compétences en programmation, bases de données, réseau et gestion de projet, tout en me donnant une base solide pour définir plus précisément mon futur professionnel.</p>
-                    <p><a class="btn btn-secondary" href="https://fr.wikipedia.org/wiki/Brevet_de_technicien_sup%C3%A9rieur_-_Services_informatiques_aux_organisations" target="_blank" role="button">En savoir plus »</a></p>
+        </header
+        <main class="container">
+            <section class="row bloc">
+                <h2 class="col-md-2">Le BTS SIO</h2>
+                <div class="col-md-10">
+                    <p>J'ai choisi le BTS SIO pour découvrir le domaine de l'informatique et acquérir des compétences techniques en programmation, bases de données, réseaux et cybersécurité. 
+                        Cette formation m'a également permis d'identifier les domaines qui m'intéressent le plus, notamment la cybersécurité.</p>
+                    <a href="https://fr.wikipedia.org/wiki/Brevet_de_technicien_sup%C3%A9rieur_-_Services_informatiques_aux_organisations" target="_blank" rel="noopener">En savoir plus sur le BTS SIO</a>
                 </div>
-                <div class="col-lg-4">
-                    <h2>Option B SLAM</h2>
-                    <p>En fin de premier semestre, on doit choisir notre option. "Solutions Logicielles et Applications Métiers" est l'option qui m'a séduit ! Travailler en équipe à la satisfaction de besoins d'un client, définir des spécifications, faire des tests, corriger des bugs, faire de la maintenance, veiller à la sécurité des données à caractère personnel... tout en apprenant les bases du métier de développeuse : modélisation des données avec Merise et UML, programmation objet avec Java, C# et PHP, conception de bases de données sous PostgreSQL et MySQL, réalisation de composants logiciels avec Symfony, gestion de projet, méthodes agiles... J'étais sûre que ça serait fait pour moi !</p>
-                    <p><a class="btn btn-secondary" href="https://www.onisep.fr/Ressources/Univers-Formation/Formations/Post-bac/bts-services-informatiques-aux-organisations-option-b-solutions-logicielles-et-applications-metiers" target="_blank" role="button" aria-label="En savoir plus sur l'option SLAM (ouvre dans un nouvel onglet)">En savoir plus »</a></p>
+            </section>
+            <section class="row bloc">
+                <h2 class="col-md-2">Option SLAM</h2>
+                <div class="col-md-10">
+                    <p>J'ai choisi l'option SLAM, axée sur le développement d'applications et la gestion des bases de données. 
+                        J'y ai découvert plusieurs langages, notamment Java, PHP et SQL, ainsi que la conception et les tests d'applications.
+                        J'ai également abordé des notions de cybersécurité, un domaine que je souhaite approfondir.</p>
+                    <a href="https://www.onisep.fr/Ressources/Univers-Formation/Formations/Post-bac/bts-services-informatiques-aux-organisations-option-b-solutions-logicielles-et-applications-metiers" target="_blank" rel="noopener">En savoir plus sur l'option SLAM</a>
                 </div>
-                <div class="col-lg-4">
-                    <h2>À propos</h2>
-                    <p>Ce portfolio présente mes compétences et expériences en développement. N'hésitez pas à me contacter pour des collaborations !</p>
-                    <p><a class="btn btn-secondary" href="pages/contact.html">En savoir plus</a></p>
+            </section>
+            <section class="row bloc">
+                <h2 class="col-md-2">À propos</h2>
+                <div class="col-md-10">
+                    <p>Ce portfolio présente mon parcours, mes compétences et les projets réalisés au cours de ma formation.
+                        Vous y trouverez également mes expériences et mon évolution dans le domaine de l'informatique.</p>
+                    <a href="pages/contact.html">Me contacter</a>
                 </div>
-                </div>
-            </div>
-            <hr>
-            <p class="text-center" id="copyright">©Lisy Jacquier 2025</p>
-        </div>
-    </footer>
+            </section>
+        </main>
 
-        <!-- Optional JavaScript -->
-        <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
+        <div id="pied"></div>
+
+        <script src="menu.js"></script>
+
         <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns" crossorigin="anonymous"></script>
-    </body>
-</html>
+
+        <!-- Pluie de chiffres binaires -->
+        <script>
+            const canvas = document.getElementById('matrix');
+            canvas.width = 360;
+            canvas.height = window.innerHeight;
+            canvas.style.cssText = 'position:fixed;top:0;right:0;z-index:-1;max-width:50%;height:100vh;opacity:.4;pointer-events:none';
+
+            document.querySelector('.accueil').style.background = 'transparent';
+
+            const ctx = canvas.getContext('2d');
+            const colonnes = Array(20).fill(0);
+
+            setInterval(() => {
+                ctx.fillStyle = 'rgba(0,20,4,0.12)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.fillStyle = '#4ade80';
+                ctx.font = '16px monospace';
+
+                colonnes.forEach((y, i) => {
+                    ctx.fillText(Math.floor(Math.random() * 2), i * 18, y);
+                    colonnes[i] = y > canvas.height && Math.random() > 0.95 ? 0 : y + 18;
+                });
+            }, 80);
+        </script>
+
+        <!-- Effet souris -->                
+        <script>
+
+            let dernier = 0;
+            document.addEventListener('mousemove', (e) => {
+                if (Date.now() - dernier < 200)
+                    return;
+                dernier = Date.now();
+                const chiffre = document.createElement('span');
+                chiffre.textContent = Math.round(Math.random());
+                chiffre.style.cssText = `
+        position: fixed;
+        left: ${e.clientX + 12}px;
+        top: ${e.clientY + 18}px;
+        color: #4ECF4E;
+        font: 14px monospace;
+        pointer-events: none;
+    `;
+                document.body.appendChild(chiffre);
+                chiffre.animate(
+                        [{opacity: 1}, {opacity: 0, transform: 'translateY(25px)'}],
+                        600
+                        ).onfinish = () => chiffre.remove();
+
+            });
+
+        </script>

@@ -1,0 +1,136 @@
+:root {
+    --fond: #001404;
+    --carte: #002406;
+    --texte: white;
+    --detail: #4ECF4E;
+    --bord: #138016;
+}
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+}
+h1, h2, .navbar-brand, figcaption {
+    font-family: "Archivo Black", sans-serif;
+}
+
+a, a:hover {
+    color: var(--detail);
+}
+
+.navbar {
+    background: var(--fond);
+    border-bottom: 1px solid var(--bord);
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--texte);
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--detail);
+}
+.dropdown-menu {
+    background: var(--carte);
+    border: 1px solid var(--bord);
+}
+.dropdown-item {
+    color: var(--texte);
+}
+.dropdown-item:hover, .dropdown-item:focus {
+    background: var(--bord);
+    color: var(--detail);
+}
+
+.accueil {
+    padding: 8rem 0 4rem;
+}
+.accueil h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+}
+.accueil h1::before {
+    color: var(--detail);
+}
+
+figure {
+    margin: 2rem 0 0;
+}
+#maPhoto {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--detail);
+}
+figcaption {
+    margin-top: .5rem;
+    color: var(--detail);
+}
+
+.bloc {
+    background: var(--carte);
+    border: 2px solid var(--bord);
+    border-radius: 12px;
+    max-width: 1150px;
+    margin: 0 auto 1.5rem;
+    padding: 1.5rem 1rem;
+}
+.bloc, .rubrique {
+    transition: transform .2s, box-shadow .2s;
+}
+.bloc:hover, .rubrique:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(78, 207, 78, .45);
+}
+.bloc h2 {
+    font-size: 1.3rem;
+    color: var(--detail);
+}
+
+.btn-detail, .btn-detail:hover {
+    background: var(--detail);
+    color: var(--fond);
+    font-weight: 600;
+}
+
+footer {
+    padding: 2rem;
+    border-top: 1px solid var(--bord);
+}
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--detail);
+    outline-offset: 3px;
+}
+.accueil {
+    position: relative;
+}
+.accueil .container {
+    position: relative;
+    z-index: 1;
+}
+
+details.bloc {
+    padding: 1.5rem;
+}
+.bloc summary {
+    cursor: pointer;
+}
+.bloc summary h2 {
+    display: inline;
+    margin-left: .5rem;
+}
+.bloc[open] summary {
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: var(--fond);
+}
+
+/* Souris personnalisée */
+* {
+    cursor: url("../images/curseur.png") 2 3, auto !important;
+}
+a, a *, button, summary, summary * {
+    cursor: url("../images/curseurclick.png") 0 0, pointer !important;
+}

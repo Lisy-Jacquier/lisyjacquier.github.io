@@ -1,0 +1,142 @@
+
+:root {
+    --fond: #001400;
+    --carte: #002406;
+    --texte: white;
+    --detail: #4ECF4E;
+    --bord: #138016;
+}
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+    padding-top: 75px;
+}
+
+h1, h2, .navbar-brand {
+    font-family: "Archivo Black", sans-serif;
+}
+
+a, a:hover {
+    color: var(--detail);
+}
+
+.navbar {
+    background: var(--fond);
+    border-bottom: 1px solid var(--bord);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--texte);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .active > .nav-link {
+    color: var(--detail);
+}
+
+.dropdown-menu {
+    background: var(--carte);
+    border: 1px solid var(--bord);
+}
+
+.dropdown-item {
+    color: var(--texte);
+}
+
+.dropdown-item:hover {
+    background: var(--bord);
+    color: var(--detail);
+}
+
+.entete {
+    text-align: center;
+    padding: 4rem 1rem;
+    border-bottom: 1px solid var(--bord);
+    margin-bottom: 2rem;
+}
+
+.entete h1 {
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    margin: 1rem 0;
+}
+
+.entete p {
+    color: #b5c5b5;
+}
+
+.titre-section {
+    color: var(--detail) !important;
+    font-family: monospace;
+}
+
+.rubrique {
+    background: var(--carte);
+    border: 1px solid var(--bord);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    transition: .2s;
+}
+
+.rubrique:hover {
+    border-color: var(--detail);
+    box-shadow: 0 0 18px rgba(78, 207, 78, .2);
+}
+
+.rubrique h2 {
+    color: var(--detail);
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+}
+
+.rubrique h2 i {
+    margin-right: .4rem;
+}
+
+.rubrique p,
+.rubrique li {
+    color: #d0dcd0;
+}
+
+.rubrique li {
+    margin-bottom: .5rem;
+}
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+}
+
+.technologies span {
+    background: var(--fond);
+    color: var(--detail);
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: .4rem .9rem;
+    font-size: .9rem;
+}
+
+.retour {
+    text-align: center;
+    padding: 2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--bord);
+    margin-top: 2rem;
+}
+
+/* Curseurs */
+* {
+    cursor: url("../images/curseur.png") 2 3, auto !important;
+}
+
+a, a *, button, summary, summary * {
+    cursor: url("../images/curseurclick.png") 0 0, pointer !important;
+}

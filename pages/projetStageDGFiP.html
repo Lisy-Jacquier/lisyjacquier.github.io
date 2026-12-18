@@ -1,0 +1,138 @@
+
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Présentation du stage de Lisy Jacquier à la DGFiP.">
+    <meta name="author" content="Lisy Jacquier">
+
+    <title>Stage à la DGFiP - Portfolio de Lisy</title>
+    <link rel="icon" href="../style/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../style/css/projet.css">
+</head>
+
+<body>
+
+    <div id="menu"></div>
+
+    <main class="container">
+
+        <header class="entete">
+            <p class="titre-section">MES RÉALISATIONS</p>
+
+            <h1>Stage à la DGFiP</h1>
+
+            <p>
+                <i class="fa fa-building"></i>
+                DiSI Strasbourg <br> Mai - Juin 2026
+            </p>
+        </header>
+
+        <article class="rubrique">
+            <h2><i class="fa fa-info-circle"></i> Contexte</h2>
+
+            <p>
+                J'ai effectué mon stage au sein de la Direction des
+                Services Informatiques (DiSI) de la Direction générale
+                des Finances publiques (DGFiP), à Strasbourg,
+                dans la division GCOS/GAR.
+            </p>
+        </article>
+
+        <article class="rubrique">
+            <h2><i class="fa fa-bullseye"></i> Objectif et environnement</h2>
+
+            <p>
+                Ce stage m'a permis de découvrir un environnement informatique professionnel,
+                notamment le fonctionnement d'un environnement mainframe et la gestion des données.
+            </p>
+        </article>
+
+        <article class="rubrique">
+            <h2><i class="fa fa-tasks"></i> Mes missions</h2>
+
+            <ul>
+                <li>Conception et mise en place d'une base de données.</li>
+                <li>Développement en COBOL sur environnement mainframe z/OS.</li>
+                <li>Découverte de l'environnement GCOS et de son fonctionnement.</li>
+            </ul>
+        </article>
+
+        <article class="rubrique">
+            <h2><i class="fa fa-code"></i> Outils et technologies</h2>
+
+            <div class="technologies">
+                <span>COBOL</span>
+                <span>SQL / Bases de données</span>
+                <span>z/OS</span>
+                <span>GCOS</span>
+                <span>Python</span>
+            </div>
+        </article>
+
+        <article class="rubrique">
+            <h2><i class="fa fa-lightbulb-o"></i> Bilan</h2>
+
+            <p>
+                Cette expérience m'a permis de découvrir le fonctionnement
+                d'un service informatique au sein d'une administration,
+                de travailler dans un environnement technique différent
+                de ceux abordés en formation et d'approfondir mes
+                connaissances en développement et en bases de données.
+            </p>
+        </article>
+
+        <div class="retour">
+            <a href="../index.html">
+                <i class="fa fa-arrow-left"></i>
+                Retour à l'accueil
+            </a>
+        </div>
+
+    </main>
+
+    <div id="pied"></div>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../menu.js"></script>
+    <script src="../effets.js"></script>
+
+    
+    <!-- Effet souris -->                
+        <script>
+
+let dernier = 0;
+document.addEventListener('mousemove', (e) => {
+    if (Date.now() - dernier < 200) return;
+    dernier = Date.now();
+    const chiffre = document.createElement('span');
+    chiffre.textContent = Math.round(Math.random());
+    chiffre.style.cssText = `
+        position: fixed;
+        left: ${e.clientX + 12}px;
+        top: ${e.clientY + 18}px;
+        color: #4ECF4E;
+        font: 14px monospace;
+        pointer-events: none;
+    `;
+    document.body.appendChild(chiffre);
+    chiffre.animate(
+        [{ opacity: 1 }, { opacity: 0, transform: 'translateY(25px)' }],
+        600
+    ).onfinish = () => chiffre.remove();
+
+});
+
+</script>
+</body>
+</html>

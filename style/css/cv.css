@@ -1,0 +1,149 @@
+:root {
+    --fond: #001400;
+    --carte: #002406;
+    --texte: white;
+    --detail: #4ECF4E;
+    --bord: #138016;
+}
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+}
+h1, h2, .navbar-brand, figcaption {
+    font-family: "Archivo Black", sans-serif;
+}
+
+a, a:hover {
+    color: var(--detail);
+}
+.navbar {
+    background: var(--fond);
+    border-bottom: 1px solid var(--bord);
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--texte);
+}
+.navbar-dark .navbar-nav .nav-link:hover, .navbar-dark .navbar-nav .active > .nav-link {
+    color: var(--detail);
+}
+.dropdown-menu {
+    background: var(--carte);
+    border: 1px solid var(--bord);
+}
+.dropdown-item {
+    color: var(--texte);
+}
+.dropdown-item:hover, .dropdown-item:focus {
+    background: var(--bord);
+    color: var(--detail);
+}
+
+main {
+    padding-top: 7rem;
+}
+.entete {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.entete img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--detail);
+    margin-bottom: 1rem;
+}
+.entete h1 {
+    font-size: clamp(1.4rem, 4vw, 2.2rem);
+}
+.entete h1::before {
+    color: var(--detail);
+}
+
+.rubrique {
+    background: var(--carte);
+    border: 2px solid var(--bord);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+.rubrique h2 {
+    font-size: 1.15rem;
+    color: var(--detail);
+    margin-bottom: 1rem;
+}
+.rubrique h3 {
+    font-size: 1rem;
+    margin-bottom: .2rem;
+}
+.bloc {
+    background: var(--carte);
+    border: 2px solid var(--bord);
+    border-radius: 12px;
+    max-width: 1150px;
+    margin: 0 auto 1.5rem;
+    padding: 1.5rem 1rem;
+}
+.bloc, .rubrique {
+    transition: transform .2s, box-shadow .2s;
+}
+.bloc:hover, .rubrique:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(78, 207, 78, .45);
+}
+.bloc h2 {
+    font-size: 1.3rem;
+    color: var(--detail);
+}
+
+.btn-detail, .btn-detail:hover {
+    background: var(--detail);
+    color: var(--fond);
+    font-weight: 600;
+}
+.item {
+    border-left: 2px solid var(--detail);
+    padding-left: 1rem;
+    margin-bottom: 1.25rem;
+}
+.item p {
+    margin: 0;
+}
+.date {
+    color: var(--detail);
+    font-size: .9rem;
+}
+.ligne {
+    display: flex;
+    justify-content: space-between;
+}
+.niveau {
+    color: var(--detail);
+    letter-spacing: 3px;
+}
+.passion {
+    display: inline-block;
+    border: 1px solid var(--bord);
+    border-radius: 50px;
+    padding: .3rem 1rem;
+    margin: 0 .5rem .5rem 0;
+}
+footer {
+    background: var(--fond);
+    border-top: 1px solid var(--bord);
+    padding: 2rem;
+    text-align: center;
+}
+.categorie {
+    font-style: italic;
+}
+.fa { color: #62F967; }
+* {
+    cursor: url("../images/curseur.png") 2 3, auto !important;
+}
+a, a *, button {
+    cursor: url("../images/curseurclick.png") 0 0, pointer !important;
+}

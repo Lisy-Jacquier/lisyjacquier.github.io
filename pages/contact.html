@@ -2,98 +2,107 @@
 <!doctype html>
 <html lang="fr">
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Contacter Lisy Jacquier.">
-    <meta name="author" content="Lisy Jacquier">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Contacter Lisy Jacquier.">
+        <meta name="author" content="Lisy Jacquier">
 
-    <title>Contact</title>
+        <title>Contact</title>
 
-    <link rel="icon" href="../style/favicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="../style/css/contact.css">
+        <link rel="icon" href="../style/favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="../style/css/contact.css">
 
-</head>
-<body>
-    <div id="menu"></div>
-    <main class="container">
-        <header class="entete">
-            <h1>Me contacter</h1>
-            <p>
-                Vous souhaitez échanger avec moi à propos de mon parcours,
-                de mes projets ou d'une opportunité professionnelle ?
-                Vous pouvez me retrouver ici.
-            </p>
-        </header>
-        <section class="row justify-content-center">
-            
-            <div class="col-md-5 mb-4">
-                <article class="carte-contact">
-                    <i class="fa fa-envelope"></i>
-                    <h2>Adresse e-mail</h2>
-                    <p>Pour toute demande ou prise de contact.</p>
-                    <a href="mailto:lisy.jacquier@gmail.com">lisy.jacquier@gmail.com </a>
+    </head>
+    <body>
+        <div id="menu"></div>
+        <main class="container">
+            <header class="entete">
+                <h1>Me contacter</h1>
+                <p>
+                    Vous souhaitez échanger avec moi à propos de mon parcours,
+                    de mes projets ou d'une opportunité professionnelle ?
+                    Vous pouvez me retrouver ici.
+                </p>
+            </header>
+            <section class="row justify-content-center">
+
+                <article class="rubrique">
+                <div class="col-md-5 mb-4">
+                    <article class="carte-contact">
+                        <i class="fa fa-envelope"></i>
+                        <h2>Adresse e-mail</h2>
+                        <p>Pour toute demande ou prise de contact.</p>
+                        <a href="mailto:lisy.jacquier@gmail.com">lisy.jacquier@gmail.com </a>
+                    </article>
+                </div>
                 </article>
-            </div>
-            
-            <div class="col-md-5 mb-4">
-                <article class="carte-contact">
-                    <i class="fa fa-github"></i>
-                    <h2>GitHub</h2>
-                    <p>Découvrir mes dépôts et projets.</p>
-                    <a href="https://github.com/lisy-jacquier/" target="_blank" rel="noopener noreferrer"> Voir mon profil GitHub ></a>
+
+                <article class="rubrique">
+                    <div class="col-md-5 mb-4">
+                        <article class="carte-contact">
+                            <i class="fa fa-github"></i>
+                            <h2>GitHub</h2>
+                            <p>Découvrir mes dépôts et projets.</p>
+                            <a href="https://github.com/lisy-jacquier/" target="_blank" rel="noopener noreferrer"> Voir mon profil GitHub ></a>
+                        </article>
+                    </div>
                 </article>
-            </div>
 
-            <div class="col-md-5 mb-4">
-                <article class="carte-contact">
-                    <i class="fa fa-linkedin"></i>
-                    <h2>LinkedIn</h2>
-                    <p>Pour retrouver mon parcours professionnel.</p>
-                    <a href="https://www.linkedin.com/in/lisy-jacquier/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a>
+                <article class="rubrique">
+                <div class="col-md-5 mb-4">
+                    <article class="carte-contact">
+                        <i class="fa fa-linkedin"></i>
+                        <h2>LinkedIn</h2>
+                        <p>Pour retrouver mon parcours professionnel.</p>
+                        <a href="https://www.linkedin.com/in/lisy-jacquier/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a>
+                    </article>
+                </div>
                 </article>
-            </div>
-            
-        </section>
-    </main>
-    <div id="pied"></div>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../menu.js"></script>
-    
-<!-- Effet souris --> 
-    <script>
-let dernier = 0;
-document.addEventListener('mousemove', (e) => {
-    
-    if (Date.now() - dernier < 200) return;
-    dernier = Date.now();
-    const chiffre = document.createElement('span');
-    chiffre.textContent = Math.round(Math.random());
+            </section>
+        </main>
+        <div id="pied"></div>
 
-    chiffre.style.cssText = `
-        position: fixed;
-        left: ${e.clientX + 12}px;
-        top: ${e.clientY + 18}px;
-        color: #4ECF4E;
-        font: 14px monospace;
-        pointer-events: none;
-    `;
 
-    document.body.appendChild(chiffre);
 
-    chiffre.animate(
-        [{ opacity: 1 }, { opacity: 0, transform: 'translateY(25px)' }],
-        600
-    ).onfinish = () => chiffre.remove();
-});
-</script>
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="../menu.js"></script>
 
-</body>
+        <!-- Effet souris --> 
+        <script>
+            let dernier = 0;
+            document.addEventListener('mousemove', (e) => {
+
+                if (Date.now() - dernier < 200)
+                    return;
+                dernier = Date.now();
+                const chiffre = document.createElement('span');
+                chiffre.textContent = Math.round(Math.random());
+
+                chiffre.style.cssText = `
+            position: fixed;
+            left: ${e.clientX + 12}px;
+            top: ${e.clientY + 18}px;
+            color: #4ECF4E;
+            font: 14px monospace;
+            pointer-events: none;
+        `;
+
+                document.body.appendChild(chiffre);
+
+                chiffre.animate(
+                        [{opacity: 1}, {opacity: 0, transform: 'translateY(25px)'}],
+                        600
+                        ).onfinish = () => chiffre.remove();
+            });
+        </script>
+
+    </body>
 </html>

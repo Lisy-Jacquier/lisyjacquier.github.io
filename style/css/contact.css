@@ -60,7 +60,6 @@ main {
     font-size: clamp(1.4rem, 4vw, 2.2rem);
 }
 .entete h1::before {
-    content: "</> ";
     color: var(--detail);
 }
 
@@ -79,6 +78,31 @@ main {
 .rubrique h3 {
     font-size: 1rem;
     margin-bottom: .2rem;
+}
+.bloc {
+    background: var(--carte);
+    border: 2px solid var(--bord);
+    border-radius: 12px;
+    max-width: 1150px;
+    margin: 0 auto 1.5rem;
+    padding: 1.5rem 1rem;
+}
+.bloc, .rubrique {
+    transition: transform .2s, box-shadow .2s;
+}
+.bloc:hover, .rubrique:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(78, 207, 78, .45);
+}
+.bloc h2 {
+    font-size: 1.3rem;
+    color: var(--detail);
+}
+
+.btn-detail, .btn-detail:hover {
+    background: var(--detail);
+    color: var(--fond);
+    font-weight: 600;
 }
 .item {
     border-left: 2px solid var(--detail);
@@ -113,10 +137,10 @@ footer {
     padding: 2rem;
     text-align: center;
 }
-.fa {
-    color: #62F967;
+.categorie {
+    font-style: italic;
 }
-
+.fa { color: #62F967; }
 * {
     cursor: url("../images/curseur.png") 2 3, auto !important;
 }
